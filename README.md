@@ -95,3 +95,6 @@ Built on CEP. Adobe is moving extensions to UXP, so a future Premiere version ma
 Feedback
 
 Found a bug or have an idea? Open an issue and include your Premiere version, your OS and the exact message shown in the panel's status line.
+
+
+mateen here
